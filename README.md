@@ -1,52 +1,45 @@
-# Bijar Khan | Data Scientist
+<h1 align="center">Hi, I'm Bijar Khan 👋</h1>
+<h3 align="center">Data Scientist | Python, Data Analysis, Machine Learning & Data Visualisation</h3>
+<p align="center"><i>Python data projects, MT5 trading automation (gold, Bitcoin & currency bots) and n8n content agents — bots in testing and strategy refinement, not proven profitable.</i></p>
+<p align="center">📍 Karachi, Pakistan</p>
 
-**Data Science graduate — Institute of Business Management, BS Data Science (Sep 2021 – Dec 2025), Karachi, Pakistan**
+---
 
-I build practical Python data work and automation: data analysis, cleaning, visualisation and machine-learning models, using Excel and Power BI. I also build n8n and Python automation, and Python MT5/Telegram trading-bot automation — in testing, not proven profitable, with no profit claims.
-
-- 📍 Karachi, Pakistan
-- 🎓 Google Data Analytics certificate (Aug 2025)
-- 🔗 LinkedIn: https://www.linkedin.com/in/bijarkhan
-- 🔗 PeoplePerHour: https://www.peopleperhour.com/freelancer/bijar-khan-zvayjayy
-
-## About Me
-
-```python
-class DataScientist:
-    name = "Bijar Khan"
-    location = "Karachi, Pakistan"
-    focus = ["Data Analysis", "Machine Learning", "Data Visualisation", "AI Automation"]
-    building = "Python data work and self-running automation on MetaTrader 5"
-    rule = "Capital protection > correct execution > validated strategy"
+### $ whoami
+```json
+{
+  "name": "Bijar Khan",
+  "role": "Data Scientist",
+  "focus": ["Data Analysis", "Machine Learning", "Python Automation"],
+  "stack": ["Python", "pandas", "NumPy", "scikit-learn", "MetaTrader 5", "n8n", "Telegram API"],
+  "tools": ["Microsoft Excel", "Microsoft Power BI", "Prompt Engineering"],
+  "location": "Karachi, Pakistan"
+}
 ```
 
-## Tech Stack
+### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![MetaTrader 5](https://img.shields.io/badge/MetaTrader_5-0d1117?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Microsoft Power BI](https://img.shields.io/badge/Microsoft_Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0d1117?style=for-the-badge)
 
-Python · pandas · NumPy · scikit-learn · MetaTrader 5 · n8n · Telegram API · Microsoft Excel · Microsoft Power BI · Prompt Engineering
+### 📌 Featured Projects
+- **Data Science Job Analysis with Python** — Analysed 2023 Data Science job postings to find in-demand skills, salary trends and optimal skills (repo: Pyhton_Data_Project)
+- **Blog Writing Agent** — n8n workflow agent for blog writing, built with prompt engineering
+- **Content Repurposing Bot** — n8n automation that repurposes content into new formats, built with prompt engineering
+- **Gold Trading Bot** — Python + MT5 / Telegram bot for XAU/USD. In testing and strategy refinement — not proven profitable
+- **Bitcoin Bot** — Python + MT5 bot for BTCUSDm. In testing and strategy refinement — not proven profitable
+- **Currency Bot** — Python + MT5 bot for EURUSDm, GBPUSDm, USDJPYm, USDCHFm, NZDUSDm, USDCADm and AUDUSDm. In testing and strategy refinement — not proven profitable
 
-## Featured Projects
+### 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=bijar12&show_icons=true&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bijar12&layout=compact&theme=dark)
 
-### Data Science Job Analysis with Python
-Analysed 2023 Data Science job postings using Python to find in-demand skills, salary trends and optimal skills. Repo: https://github.com/bijar12/Pyhton_Data_Project
-
-### Blog Writing Agent
-An n8n automation agent that helps write blog content. It takes a topic and produces structured blog drafts, using prompt engineering to keep the tone and structure consistent.
-
-### Content Repurposing Bot
-An n8n automation bot that repurposes content from one format into others, for example turning a blog post into shorter posts.
-
-### Gold Trading Bot — Python, MT5 / Telegram
-Automation / execution build, in testing and strategy refinement. Not proven profitable.
-
-### Bitcoin Bot — Python, MT5
-Automation / execution build, in testing and strategy refinement. Not proven profitable.
-
-### Currency Bot — Python, MT5
-Automation / execution build for 7 USD forex majors, in testing and strategy refinement. Not proven profitable.
-
-## GitHub Stats
-
-![Bijar's GitHub stats](https://github-readme-stats.vercel.app/api?username=bijar12&show_icons=true&theme=dark&title_color=D4A017&icon_color=D4A017&text_color=F5F7F2&bg_color=0B0F0C)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bijar12&layout=compact&theme=dark&title_color=D4A017&text_color=F5F7F2&bg_color=0B0F0C)
-
-*Capital protection > correct execution > validated strategy*
+### 🤝 Connect
+GitHub: https://github.com/bijar12
