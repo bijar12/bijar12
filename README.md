@@ -53,6 +53,32 @@ class DataScientist:
 
 ---
 
+![Data Science](assets/data-science.svg)
+
+| | |
+|---|---|
+| ![Data Analysis & Visualisation](assets/card-data-1.svg) | ![Machine Learning](assets/card-data-2.svg) |
+| ![Data Science Job Analysis](assets/card-data-3.svg) | |
+
+- **Data Analysis & Visualisation** — Cleaning messy data, exploring it with Python, and turning it into clear charts and findings, in Python, Excel and Power BI.
+- **Machine Learning** — Building and testing scikit-learn models on real datasets, with pandas and NumPy. Honest about the stage: still learning and testing, not a finished expert.
+- **Data Science Job Analysis** — Analysed 2023 Data Science job postings to find in-demand skills, salary trends and optimal skills (repo: Pyhton_Data_Project).
+
+### For HR & Recruiters
+
+- **Education:** BS Data Science, Institute of Business Management (IoBM), Sep 2021 – Dec 2025, Karachi, Pakistan
+- **Certificate:** Google Data Analytics, Aug 2025
+- **What I offer:** data cleaning, exploratory data analysis, data visualisation and dashboards in Excel and Power BI, Python automation, and machine learning basics with scikit-learn — plus n8n content automation (Blog Writing Agent and Content Repurposing Bot).
+
+| Area | Skills |
+|---|---|
+| Data Analysis | Data cleaning, exploratory data analysis, finding patterns in real datasets |
+| Visualisation | Charts and dashboards in Python (pandas, Matplotlib), Microsoft Excel, Microsoft Power BI |
+| Machine Learning | scikit-learn, pandas, NumPy — building and testing models on real datasets |
+| Tools | Python, Microsoft Excel, Microsoft Power BI, Prompt Engineering, n8n |
+
+---
+
 ![Architecture](assets/architecture-header.svg)
 
 ![Architecture — signal to execution](assets/architecture.svg)
